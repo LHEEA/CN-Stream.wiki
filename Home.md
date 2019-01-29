@@ -12,23 +12,23 @@ CN-Stream can be compiled as an executable file for the study of specific wave p
 
 **Any publication or report using CN-Stream have to refer to the corresponding publications**
 
-* Ducrozet G., Bouscasse B., Gouin, M., Ferrant P. and Bonnefoy F.: HOS-ocean: CN-Stream: Open-source library for nonlinear regular waves using stream function theory. submitted to Comp. Phys. Comm., 2019; [doi:xxx](http://dx.doi.org/xxx)
+* Ducrozet G., Bouscasse B., Gouin, M., Ferrant P. and Bonnefoy F.: CN-Stream: Open-source library for nonlinear regular waves using stream function theory. submitted to Comp. Phys. Comm., 2019; [doi:xxx](http://dx.doi.org/xxx)
 
 #### License
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
 **Main points** one has to remind **about this license**:
-* HOS-ocean is a free software. This means:
+* CN-Stream is a free software. This means:
     * the freedom to use it for any purpose,
     * the freedom to change it to suit your needs,
     * the freedom to share it with your friends and neighbors, and
     * the freedom to share the changes you make.
 * GPL license uses concept of copyleft
-    * HOS-ocean stay a free software, no matter who changes or distributes the program
+    * CN-Stream stay a free software, no matter who changes or distributes the program
     * if you release a modified version to the public in some way, the GPL requires you to make the modified source code available to the program's users, under the GPL.
-    * if you want to include HOS-ocean in your program and distribute it, your program must also be free software (with GPL or compatible license).
-* HOS-ocean may be released under another license for specific commercial softwares. Contact us for details
+    * if you want to include CN-Stream in your program and distribute it, your program must also be free software (with GPL or compatible license).
+* CN-Stream may be released under another license for specific commercial softwares. Contact us for details
 
 #### Download
 
