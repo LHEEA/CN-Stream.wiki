@@ -2,7 +2,7 @@
 
 **[[Installation]]**
 
-**[[Running & Using CN Stream]]**
+**[[Running, Linking and Using CN Stream]]**
 
 **[[Contributions to CN Stream]]**
 
