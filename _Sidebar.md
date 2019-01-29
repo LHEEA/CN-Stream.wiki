@@ -4,6 +4,6 @@
 
 **[[Running & Using CN Stream]]**
 
-**[[Contribution to CN Stream]]**
+**[[Contributions to CN Stream]]**
 
 **[[Theory and references]]**
